@@ -1,0 +1,13 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "octref.vetur",
+    "naumovs.color-highlight",
+    "mhutchie.git-graph",
+    "msjsdiag.vscode-react-native",
+    "formulahendry.auto-rename-tag",
+    "shardulm94.trailing-spaces",
+    "ms-vscode.vscode-typescript-tslint-plugin"
+  ]
+}

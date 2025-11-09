@@ -1,0 +1,33 @@
+{
+  "name": "frontend-app",
+  "version": "1.0.0",
+  "description": "A frontend application for managing incidents, buildings, classrooms, and users.",
+  "main": "src/main.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.7.2",
+    "@popperjs/core": "^2.11.8",
+    "axios": "^0.21.1",
+    "bootstrap": "^5.3.3",
+    "date-fns": "^4.1.0",
+    "firebase": "^11.4.0",
+    "vue": "^3.2.0",
+    "vue-demi": "^0.14.10",
+    "vue-json-excel3": "^1.0.0",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/bootstrap": "^5.2.10",
+    "@types/vue": "^1.0.31",
+    "@vitejs/plugin-vue": "^1.9.0",
+    "typescript": "^4.5.0",
+    "vite": "^2.6.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT"
+}
